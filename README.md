@@ -127,6 +127,7 @@ This brings features to Pharo <= 12.
 - `Class>>#undeclaredRegistry` returns the registry of the undeclared variables. In Pharo 13 it replaces the global `Undeclared`.
 - `OpalCompiler>>#compiledBlockClass:` gives the compiler the class of the compiled blocks, which Pharo 13 looks up in the environment of the compiler unless it is given one, for example when compiling against Ring classes. Older versions always use `CompiledBlock`, so it does nothing.
 - Alias `RBPullUpInstanceVariableRefactoring` into `RePullUpInstanceVariableRefactoring`.
+- Alias `RBParser`, `RBScanner`, `RBParseTreeRewriter` and `RBBlockReplaceRule` into `OCParser`, `OCScanner`, `OCParseTreeRewriter` and `OCBlockReplaceRule`, their names since Pharo 13.
 
 ### Up to Pharo 13
 
