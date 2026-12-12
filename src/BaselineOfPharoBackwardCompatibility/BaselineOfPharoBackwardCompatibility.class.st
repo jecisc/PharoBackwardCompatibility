@@ -74,7 +74,12 @@ BaselineOfPharoBackwardCompatibility >> postLoadUpTo12 [
 
 	self class environment
 		at: #RePullUpInstanceVariableRefactoring
-		put: (self class environment at: #RBPullUpInstanceVariableRefactoring)
+		put: (self class environment at: #RBPullUpInstanceVariableRefactoring).
+
+	self class environment at: #OCParser put: (self class environment at: #RBParser).
+	self class environment at: #OCScanner put: (self class environment at: #RBScanner).
+	self class environment at: #OCParseTreeRewriter put: (self class environment at: #RBParseTreeRewriter).
+	self class environment at: #OCBlockReplaceRule put: (self class environment at: #RBBlockReplaceRule)
 ]
 
 { #category : 'baseline' }
