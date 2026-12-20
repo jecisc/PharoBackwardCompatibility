@@ -10,6 +10,7 @@ The goal is to be able to use the latest API without breaking compatibility with
 		- [Up to Pharo 6](#up-to-pharo-6)
 		- [Up to Pharo 7](#up-to-pharo-7)
 		- [Up to Pharo 8](#up-to-pharo-8)
+		- [Up to Pharo 9](#up-to-pharo-9)
 		- [Up to Pharo 10](#up-to-pharo-10)
 		- [Up to Pharo 11](#up-to-pharo-11)
 		- [Up to Pharo 12](#up-to-pharo-12)
@@ -71,6 +72,12 @@ This brings mutiple features to Pharo <= 8.
 - `AbstractFileReference>>#ifAbsent:` allows one to execute a block only if a file does not exists.
 - `AbstractFileReference>>#ifExists:ifAbsent:` allows one to execute a different code if a file exist or not.
 
+### Up to Pharo 9
+
+This brings features to Pharo <= 9.
+
+- `SpAbstractPresenter>>#open` and `SpAbstractPresenter>>#build` open a presenter in a window and build its widget. Pharo 10 renamed `#openWithSpec` and `#buildWithSpec` into these methods.
+
 ### Up to Pharo 10
 
 This brings features to Pharo <= 10.
@@ -102,7 +109,7 @@ This brings mutiple features to Pharo <= 11.
 - `RPackageOrganizer>>#removePackage:` removes a package and its content from the system by providing a name or a package.
 - `RPackage>>#ensureTag:` and `RPackage>>#hasTag:` return the tag of a package, adding it if needed, and tell whether a package has a tag, by providing a name or a tag. `Uncategorized` names the tag of the classes that have none.
 - `RPackage>>#isUndefined` returns false: Pharo 12 files a class that belongs to no package in an undefined package, and before it every package is defined.
-- `RBMoveClassTransformation class>>#move:toPackage:` and `RBMoveClassTransformation class>>#move:toPackage:inTag:` move a class to a package, and to a tag of it. As in Pharo 12, the package and tag must exist: Pharo 11 reads them as a category, and files the class under any package whose name begins that category.
+- `RBMoveClassTransformation class>>#move:toPackage:` and `RBMoveClassTransformation class>>#move:toPackage:inTag:` move a class to a package, and to a tag of it. As in Pharo 12, the package and tag must exist: Pharo 11 reads them as a category, and files the class under any package whose name begins that category. The class is given by its name or, as before Pharo 12, by itself.
 - `BlockClosure>>#valueWithinMilliseconds:onTimeout:` evaluates a block, or the timeout block if it does not complete in the given number of milliseconds.
 - `ReAbstractRule>>#shouldCheckMethod:` is the hook a rule answers to skip methods it does not need to check, and answers true.
 - `IceWorkingCopy>>#packageNamed:ifAbsent:` returns the package of a working copy, or the result of a block when it has none by that name.
